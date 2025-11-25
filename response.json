@@ -1,0 +1,133 @@
+{
+    "figure_path": "imagedetection/singlecheck/test5/",
+    "figure_num": 2,
+    "subfig_num": 8,
+    "match_pair": [
+        {
+            "rect_image_path": "imagedetection/singlecheck/test5/results/染色图_0_7_rect.png",
+            "line_image_path": "imagedetection/singlecheck/test5/results/染色图_0_7_line.png",
+            "merge_flag": 0,
+            "class": "染色图",
+            "figure_A": "imagedetection/singlecheck/test5/images/img^1^415.3^325.6^90.0^73.1^846.0^663.0^0.png",
+            "fig_from_A": "file",
+            "fig_filename_A": "",
+            "page_A": 1,
+            "sub_box_A": {
+                "xmin": 432.0,
+                "ymin": 2.0,
+                "xmax": 846.0,
+                "ymax": 311.0
+            },
+            "figure_B": "imagedetection/singlecheck/test5/images/img^1^415.7^324.7^89.8^401.0^1732.0^1353.0^1.png",
+            "fig_from_B": "file",
+            "fig_filename_B": "",
+            "page_B": 1,
+            "sub_box_B": {
+                "xmin": 892.0,
+                "ymin": 17.0,
+                "xmax": 1730.0,
+                "ymax": 641.0
+            },
+            "match_num": 2515,
+            "match_image_path": "imagedetection/singlecheck/test5/results/染色图_0_7_line.png"
+        },
+        {
+            "rect_image_path": "imagedetection/singlecheck/test5/results/染色图_2_5_rect.png",
+            "line_image_path": "imagedetection/singlecheck/test5/results/染色图_2_5_line.png",
+            "merge_flag": 0,
+            "class": "染色图",
+            "figure_A": "imagedetection/singlecheck/test5/images/img^1^415.3^325.6^90.0^73.1^846.0^663.0^0.png",
+            "fig_from_A": "file",
+            "fig_filename_A": "",
+            "page_A": 1,
+            "sub_box_A": {
+                "xmin": 0.0,
+                "ymin": 330.0,
+                "xmax": 413.0,
+                "ymax": 658.0
+            },
+            "figure_B": "imagedetection/singlecheck/test5/images/img^1^415.7^324.7^89.8^401.0^1732.0^1353.0^1.png",
+            "fig_from_B": "file",
+            "fig_filename_B": "",
+            "page_B": 1,
+            "sub_box_B": {
+                "xmin": 19.0,
+                "ymin": 680.0,
+                "xmax": 854.0,
+                "ymax": 1343.0
+            },
+            "match_num": 2280,
+            "match_image_path": "imagedetection/singlecheck/test5/results/染色图_2_5_line.png"
+        },
+        {
+            "rect_image_path": "imagedetection/singlecheck/test5/results/染色图_3_6_rect.png",
+            "line_image_path": "imagedetection/singlecheck/test5/results/染色图_3_6_line.png",
+            "merge_flag": 0,
+            "class": "染色图",
+            "figure_A": "imagedetection/singlecheck/test5/images/img^1^415.3^325.6^90.0^73.1^846.0^663.0^0.png",
+            "fig_from_A": "file",
+            "fig_filename_A": "",
+            "page_A": 1,
+            "sub_box_A": {
+                "xmin": 431.0,
+                "ymin": 334.0,
+                "xmax": 846.0,
+                "ymax": 662.0
+            },
+            "figure_B": "imagedetection/singlecheck/test5/images/img^1^415.7^324.7^89.8^401.0^1732.0^1353.0^1.png",
+            "fig_from_B": "file",
+            "fig_filename_B": "",
+            "page_B": 1,
+            "sub_box_B": {
+                "xmin": 893.0,
+                "ymin": 686.0,
+                "xmax": 1729.0,
+                "ymax": 1350.0
+            },
+            "match_num": 2007,
+            "match_image_path": "imagedetection/singlecheck/test5/results/染色图_3_6_line.png"
+        },
+        {
+            "rect_image_path": "imagedetection/singlecheck/test5/results/染色图_1_4_rect.png",
+            "line_image_path": "imagedetection/singlecheck/test5/results/染色图_1_4_line.png",
+            "merge_flag": 0,
+            "class": "染色图",
+            "figure_A": "imagedetection/singlecheck/test5/images/img^1^415.3^325.6^90.0^73.1^846.0^663.0^0.png",
+            "fig_from_A": "file",
+            "fig_filename_A": "",
+            "page_A": 1,
+            "sub_box_A": {
+                "xmin": 0.0,
+                "ymin": 0.0,
+                "xmax": 413.0,
+                "ymax": 307.0
+            },
+            "figure_B": "imagedetection/singlecheck/test5/images/img^1^415.7^324.7^89.8^401.0^1732.0^1353.0^1.png",
+            "fig_from_B": "file",
+            "fig_filename_B": "",
+            "page_B": 1,
+            "sub_box_B": {
+                "xmin": 18.0,
+                "ymin": 10.0,
+                "xmax": 855.0,
+                "ymax": 633.0
+            },
+            "match_num": 1935,
+            "match_image_path": "imagedetection/singlecheck/test5/results/染色图_1_4_line.png"
+        }
+    ],
+    "type_subimg_count": {
+        "统计图": 0,
+        "其他": 0,
+        "条带图": 0,
+        "染色图": 8,
+        "示意图": 0,
+        "造影图": 0,
+        "实物图": 0
+    },
+    "match_times": 28,
+    "match_time": 16.17859935760498,
+    "ocr_close": "False",
+    "start_time": "2025-08-24 10:59:49",
+    "end_time": "2025-08-24 11:00:12"
+}

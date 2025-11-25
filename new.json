@@ -1,0 +1,75 @@
+{
+    "code": 0,
+    "msg": "string",
+    "data": [
+        {
+            "file_name": "string",
+            "file_path": "string",
+            "is_single": true,
+            "is_multi": true,
+            "is_aigc": true,
+            "single_check_report": {
+                "fig_num": 0,
+                "fig_path": "string",
+                "subfig_num": 0,
+                "match_pair": [
+                    {
+                        "match_image_path": "string",
+                        "match_num": "string",
+                        "class": "string",
+                        "fig_path_A": "string",
+                        "sub_box_A": {
+                            "x": 0,
+                            "y": 0,
+                            "width": 0,
+                            "height": 0
+                        },
+                        "fig_path_B": "string",
+                        "sub_box_B": {
+                            "x": 0,
+                            "y": 0,
+                            "width": 0,
+                            "height": 0
+                        }
+                    }
+                ]
+            },
+            "multi_check_report": {
+                "fig_num": 0,
+                "fig_path": "string",
+                "subfig_num": 0,
+                "match_pair": [
+                    {
+                        "match_image_path": "string",
+                        "match_num": "string",
+                        "class": "string",
+                        "fig_path_A": "string",
+                        "sub_box_A": {
+                            "x": 0,
+                            "y": 0,
+                            "width": 0,
+                            "height": 0
+                        },
+                        "fig_path_B": "string",
+                        "sub_box_B": {
+                            "x": 0,
+                            "y": 0,
+                            "width": 0,
+                            "height": 0
+                        },
+                        "original_file_name": "string",
+                        "original_file_path": "string"
+                    }
+                ]
+            },
+            "aigc_check_report": [
+                {
+                    "fig_path": "string",
+                    "file_name": "string",
+                    "is_aigc": true,
+                    "aigc_probability": 0
+                }
+            ]
+        }
+    ]
+}

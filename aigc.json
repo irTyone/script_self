@@ -1,0 +1,106 @@
+{
+    "id": "test0",
+    "figureNum": 6,
+    "aigcCount": 3,
+    "beginTime": "2025-09-21 15:22:35.762578",
+    "finishTime": "2025-09-21 15:22:43.596972",
+    "result": {
+      "figure_num": 6,
+      "sub_count": 103,
+      "aigc_count": 3,
+      "subfig_aigc_list": [
+        {
+          "clas_type": "Ⱦɫͼ",
+          "bndbox": {
+            "xmin": 544.0,
+            "ymin": 708.0,
+            "xmax": 951.0,
+            "ymax": 1114.0
+          },
+          "page_no": 1,
+          "subimg_index": 9,
+          "is_aigc": true,
+          "aigc_probability": 0.8345082402229309,
+          "fig_from": "file",
+          "fig_filename": "0.png",
+          "aigc_bigimg_path": "/root/flask_multi_insert/aigc_paper_figure/test0/0.png",
+          "aigc_bigimgPage_path": "/root/flask_multi_insert/aigc_paper_figure/test0/page_1.png",
+          "page_box_a": {
+            "xmin": 20.0,
+            "ymin": 20.0,
+            "xmax": 932.0960083007812,
+            "ymax": 1146.0799560546875
+          },
+          "page_box_A": {
+            "xmin": 510.7816305792532,
+            "ymin": 706.705089480378,
+            "xmax": 877.9656813986578,
+            "ymax": 1100.4936012445494
+          },
+          "aigc_subimg_path": "imagedetection/test0/aigccheck/results/Ⱦɫͼ_1_0_9_aigc_subimg.png"
+        },
+        {
+          "clas_type": "Ⱦɫͼ",
+          "bndbox": {
+            "xmin": 367.0,
+            "ymin": 79.0,
+            "xmax": 564.0,
+            "ymax": 273.0
+          },
+          "page_no": 2,
+          "subimg_index": 1,
+          "is_aigc": true,
+          "aigc_probability": 0.959046483039856,
+          "fig_from": "file",
+          "fig_filename": "1.png",
+          "aigc_bigimg_path": "/root/flask_multi_insert/aigc_paper_figure/test0/1.png",
+          "aigc_bigimgPage_path": "/root/flask_multi_insert/aigc_paper_figure/test0/page_2.png",
+          "page_box_a": {
+            "xmin": 20.0,
+            "ymin": 20.0,
+            "xmax": 706.0159912109375,
+            "ymax": 909.9199829101562
+          },
+          "page_box_A": {
+            "xmin": 300.05324669011577,
+            "ymin": 83.56571306501117,
+            "xmax": 450.3815562213223,
+            "ymax": 239.6637932499753
+          },
+          "aigc_subimg_path": "imagedetection/test0/aigccheck/results/Ⱦɫͼ_2_1_1_aigc_subimg.png"
+        },
+        {
+          "clas_type": "Ⱦɫͼ",
+          "bndbox": {
+            "xmin": 365.0,
+            "ymin": 23.0,
+            "xmax": 725.0,
+            "ymax": 264.0
+          },
+          "page_no": 5,
+          "subimg_index": 0,
+          "is_aigc": true,
+          "aigc_probability": 0.8591321110725403,
+          "fig_from": "file",
+          "fig_filename": "5.png",
+          "aigc_bigimg_path": "/root/flask_multi_insert/aigc_paper_figure/test0/5.png",
+          "aigc_bigimgPage_path": "/root/flask_multi_insert/aigc_paper_figure/test0/page_5.png",
+          "page_box_a": {
+            "xmin": 199.18251037597656,
+            "ymin": 729.280517578125,
+            "xmax": 990.2034454345703,
+            "ymax": 1309.6004638671875
+          },
+          "page_box_A": {
+            "xmin": 581.0907660590278,
+            "ymin": 753.8161035425522,
+            "xmax": 957.7674018012153,
+            "ymax": 1010.9063738654642
+          },
+          "aigc_subimg_path": "imagedetection/test0/aigccheck/results/Ⱦɫͼ_5_5_0_aigc_subimg.png"
+        }
+      ],
+      "figure_path": "imagedetection/test0/"
+    },
+    "total_execution_time": 14.640265464782715
+  }
